@@ -1,0 +1,18 @@
+meta {
+  name: Create tasks
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:8080/tasks
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+  "id": 1,
+  "description": "desenvolver o projeto"
+  }
+}

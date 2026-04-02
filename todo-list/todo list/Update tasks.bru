@@ -1,0 +1,17 @@
+meta {
+  name: Update tasks
+  type: http
+  seq: 1
+}
+
+put {
+  url: http://localhost:8080/tasks/2
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "description": "teste"
+  }
+}
